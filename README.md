@@ -110,3 +110,9 @@ Licensed under the GNU General Public License 3.0 for compatible open source pro
 <br>
 
 Copyright 2023 Fisssion LLC
+
+
+## FAQ
+**Q: Why does `overflow-x: hidden` stop animations?**
+A: When applied to the `html` or `body`, it can interfere with scroll calculations. Apply it to an inner container instead.
+
